@@ -37,6 +37,17 @@
 
 <br>
 
+<a href="https://cripto-tracker-pi.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/feature-cripto-dark.svg">
+    <img src="assets/feature-cripto-light.svg" width="100%" alt="Cripto Tracker. Live crypto prices, an AI agent that looks up data and news, and hourly forecasts scored against what really happened.">
+  </picture>
+</a>
+
+**[Try the live demo](https://cripto-tracker-pi.vercel.app)** · **[Read the code](https://github.com/mejialaguna/cripto-tracker)** · Ask the agent *how accurate have the predictions been so far?* The app does the math, and checks the prices and percents in the daily AI report before it saves it.
+
+<br>
+
 ## <img src="assets/icon-logo.svg" height="26" alt=""> How I ship with AI agents
 
 <picture>
@@ -118,7 +129,7 @@ I build the tools around Claude Code and OpenAI Codex that make this work:
 
 <br>
 
-**AI** · Claude API · OpenAI API · Vercel AI SDK · MCP · RAG · Embeddings · Evals · Context engineering · Prompt engineering · Agent orchestration
+**AI** · Claude API · OpenAI API · Vercel AI SDK · LangChain · LangGraph · MCP · RAG · Embeddings · Evals · Context engineering · Prompt engineering · Agent orchestration
 
 **Languages** · HTML · CSS · SCSS · JavaScript · TypeScript
 
